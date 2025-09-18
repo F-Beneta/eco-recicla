@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: eco-recicla
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn eco_recicla_app:app"
